@@ -25,7 +25,7 @@ public class Conexao {
                 
                 Class.forName("org.postgresql.Driver");// Para quem for usar Postgres
                 
-                connection = DriverManager.getConnection("jdbc:postgresql://localhost:5432/bdueg202601",user, password);
+                connection = DriverManager.getConnection("jdbc:postgresql://localhost:5432/gamehub",user, password);
                 
             } catch (ClassNotFoundException e) {
                 e.printStackTrace();

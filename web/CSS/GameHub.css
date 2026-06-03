@@ -1,0 +1,179 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;700&family=Nunito:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: #0d0f1a;
+    color: #c8cde8;
+    min-height: 100vh;
+}
+
+.menu {
+    background: #12152b;
+    border-bottom: 1px solid #2a2f55;
+    padding: 0 2rem;
+    display: flex;
+    align-items: center;
+    height: 52px;
+    gap: 0.5rem;
+}
+
+.menu a {
+    color: #8892c8;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 0 1rem;
+    height: 52px;
+    display: inline-flex;
+    align-items: center;
+    letter-spacing: 0.04em;
+    border-bottom: 2px solid transparent;
+    transition: color 0.18s, background 0.18s;
+}
+
+.menu a:hover {
+    color: #a78bfa;
+    border-bottom-color: #a78bfa;
+    background: rgba(167, 139, 250, 0.06);
+}
+
+.container {
+    max-width: 860px;
+    margin: 3rem auto;
+    padding: 0 2rem;
+}
+
+.hero h1 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #c4b5fd;
+    margin-bottom: 1.8rem;
+}
+
+.card {
+    background: #12152b;
+    border: 1px solid #2a2f55;
+    border-radius: 14px;
+    padding: 2rem 2.2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, #7c3aed, #a78bfa, #f0abfc);
+}
+
+.card h2 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    color: #e2e8ff;
+    margin-bottom: 0.6rem;
+}
+
+.card p {
+    color: #8892c8;
+    line-height: 1.7;
+    font-size: 15px;
+    margin-bottom: 1.4rem;
+}
+
+.card h3 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #a78bfa;
+    margin-bottom: 1rem;
+}
+
+.card ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+}
+
+.card ul li {
+    background: #1a1e38;
+    border: 1px solid #2a2f55;
+    border-radius: 10px;
+    padding: 0.7rem 1rem;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: #c4b5fd;
+    transition: border-color 0.18s, background 0.18s;
+}
+
+.card ul li:hover {
+    background: #20244a;
+    border-color: #6d28d9;
+}
+.tabela{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+.tabela th{
+    background:#1a1e38;
+    color:#c4b5fd;
+    padding:12px;
+    text-align:left;
+}
+
+.tabela td{
+    padding:12px;
+    border-top:1px solid #2a2f55;
+}
+
+.tabela tr:hover{
+    background:#171b33;
+}
+.botao{
+    background:#7c3aed;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.botao:hover{
+    background:#6d28d9;
+}
+
+input[type=text]{
+    width:100%;
+    padding:12px;
+    background:#1a1e38;
+    border:1px solid #2a2f55;
+    color:white;
+    border-radius:8px;
+}
+.btn{
+    background:#7c3aed;
+    color:white;
+    padding:8px 12px;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+.btn:hover{
+    background:#6d28d9;
+}
